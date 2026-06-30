@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Savor &amp; Spice | Fine Dining Excellence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&amp;family=Montserrat:wght@300;400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#1c1b1a",
+                        "surface-container-highest": "#353434",
+                        "surface-bright": "#3a3939",
+                        "primary-container": "#1a1a1a",
+                        "on-primary-container": "#848282",
+                        "on-primary-fixed": "#1c1b1b",
+                        "secondary": "#c8c6c2",
+                        "tertiary-container": "#1b1a19",
+                        "on-secondary-fixed": "#1c1c1a",
+                        "on-primary-fixed-variant": "#474746",
+                        "on-surface-variant": "#c4c7c7",
+                        "inverse-on-surface": "#313030",
+                        "inverse-surface": "#e5e2e1",
+                        "surface": "#141313",
+                        "on-error": "#690005",
+                        "on-tertiary-container": "#858281",
+                        "surface-container-low": "#1c1b1b",
+                        "secondary-fixed": "#e5e2de",
+                        "tertiary-fixed": "#e6e2df",
+                        "primary": "#c8c6c5",
+                        "accent-gold": "#D4AF37",
+                        "outline-variant": "#444748",
+                        "background": "#141313",
+                        "secondary-container": "#474744",
+                        "on-secondary-fixed-variant": "#474744",
+                        "on-secondary-container": "#b7b5b1",
+                        "outline": "#8e9192",
+                        "on-tertiary": "#31302f",
+                        "error": "#ffb4ab",
+                        "surface-tint": "#c8c6c5",
+                        "on-background": "#e5e2e1",
+                        "tertiary": "#cac6c4",
+                        "secondary-fixed-dim": "#c8c6c2",
+                        "on-secondary": "#31302e",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-tertiary-fixed-variant": "#484645",
+                        "inverse-primary": "#5f5e5e",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "primary-fixed": "#e5e2e1",
+                        "on-surface": "#e5e2e1",
+                        "surface-container-high": "#2b2a2a",
+                        "error-container": "#93000a",
+                        "surface-variant": "#353434",
+                        "surface-dim": "#141313",
+                        "surface-container": "#201f1f",
+                        "on-primary": "#313030",
+                        "on-error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#cac6c4"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "xs": "4px",
+                        "xl": "80px",
+                        "base": "8px",
+                        "sm": "12px",
+                        "lg": "48px",
+                        "container-max": "1200px",
+                        "md": "24px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Montserrat"],
+                        "label-caps": ["Montserrat"],
+                        "body-lg": ["Montserrat"],
+                        "headline-lg": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.15em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.8", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(20, 19, 19, 0.4);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .hero-parallax {
+            background-attachment: fixed;
+        }
+        .btn-gold {
+            background-color: #D4AF37;
+            color: #141313;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 0 0 rgba(212, 175, 55, 0);
+        }
+        .btn-gold:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 20px 0 rgba(212, 175, 55, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden">
+<nav class="fixed top-0 w-full z-50 bg-surface/10 backdrop-blur-md border-b border-primary/20 shadow-sm px-gutter py-4 flex justify-between items-center transition-all duration-500 ease-in-out">
+<div class="flex items-center gap-4">
+<img alt="Savor &amp; Spice" class="h-10 w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbsIyz58JbALYEr6pXyf_Czt32Y99Oy7aPDbHxGC6yAi45HTlbxkoQoMtyZMht1njQIb9NohrAn-ISVp44SF0Sbf_KJqDa1S08_7WlgKC7U3LIVvIPk_JnMKB454o34P2j4aDTjvmVVoQQFIC5Bpr9H0J-UQ2k8KNIDLofr8TzFOhNHCL7UrNhPZUaKxpaJpauIJjU4sRI4qlZuAtjLK3-u5B5eIyQiNgkjMhvbdOcVQsfv7fj3JSv"/>
+<span class="font-display-lg-mobile text-display-lg-mobile text-primary italic hidden md:block">Savor &amp; Spice</span>
+</div>
+<div class="hidden lg:flex items-center space-x-8">
+<a class="font-label-caps text-label-caps uppercase tracking-widest text-primary border-b border-primary pb-1 transition-colors duration-300" href="#home">Home</a>
+<a class="font-label-caps text-label-caps uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300" href="#menu">Menu</a>
+<a class="font-label-caps text-label-caps uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300" href="#about">About</a>
+<a class="font-label-caps text-label-caps uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300" href="#gallery">Gallery</a>
+<a class="font-label-caps text-label-caps uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300" href="#contact">Contact</a>
+</div>
+<a class="btn-gold px-6 py-2 rounded-xl font-label-caps text-label-caps uppercase tracking-widest hover:scale-105 transition-transform duration-200" href="#reservations">
+            Book a Table
+        </a>
+</nav>
+<header class="relative h-screen w-full flex items-center justify-center overflow-hidden" id="home">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-black/50 z-10"></div>
+<div class="w-full h-full bg-cover bg-center hero-parallax" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCFmPSx8W4zMvQZCXL5iyaXaQQu5wEAFzITRNtmZNxpwEoWm4fXf6Gh83j023vWpNStSFtDGu_cSZK3oYgWrdSKmgY9D4bDLplepIL2TGgJZk-bbqOpWa9RFJNhmTPIjdXQe5_rqTI8fqQR5FGCtJr14JZpVs1tO3hSGwJbZ4RBmoa4HuBYN2N1bo5mWvAc_buKwFwfd5XsWlBAeYRKRweWM6ocm4BqbudttgMxT3rBDphm_NDqMzox');"></div>
+</div>
+<div class="relative z-20 text-center max-w-4xl px-gutter reveal active">
+<h1 class="font-display-lg text-display-lg text-on-background mb-6 leading-tight">
+                Experience Fine Dining Like Never Before
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-2xl mx-auto">
+                Crafting unforgettable culinary journeys with the freshest seasonal ingredients and visionary chef-led creations.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<a class="btn-gold px-8 py-4 rounded-xl font-headline-md text-headline-md flex items-center justify-center gap-2" href="#reservations">
+                    Reserve a Table
+                    <span class="material-symbols-outlined">restaurant</span>
+</a>
+<a class="glass-card px-8 py-4 rounded-xl font-headline-md text-headline-md border border-accent-gold/40 text-accent-gold hover:bg-accent-gold/10 transition-colors" href="#menu">
+                    View Menu
+                </a>
+</div>
+</div>
+</header>
+<section class="py-xl max-w-container-max mx-auto px-gutter" id="menu">
+<div class="text-center mb-lg reveal">
+<span class="font-label-caps text-label-caps text-accent-gold uppercase tracking-[0.3em] mb-4 block">Curated Selection</span>
+<h2 class="font-headline-lg text-headline-lg text-on-background">Featured Creations</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg">
+<div class="reveal glass-card rounded-xl overflow-hidden group">
+<div class="h-64 w-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBeL6K5zIO89uQMHqThXbQjlIqzGqGW9JRijqUZ3vYFJH-zh6d2QD_TIE_tpwpBv0VUnoSQ6TdASDjIgHb1rslFZr6MZz7ay5QHmFNdNtqdgB0rfWkMCBCktY08xK6lUDDY842T2W0Tx4TqyBKIpI-W5F-ns-PLBcu_uGoyKrx7AGXqiN2V_BIzLTJqsjGXImIrGWN97oXyFOkvERBgDtWR2gHzz5vYBO92WMLKl9uP0GDpma5jfZQa'); background-position: 0 0;"></div>
+<div class="p-md">
+<div class="flex justify-between items-center mb-2">
+<h3 class="font-headline-md text-headline-md text-primary">Pan-Seared Scallops</h3>
+<span class="font-headline-md text-headline-md text-accent-gold">$32</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Diver scallops, parsnip purée, pomegranate reduction, micro-greens.</p>
+<button class="w-full border border-accent-gold/20 py-3 rounded-lg text-accent-gold font-label-caps text-label-caps uppercase hover:bg-accent-gold hover:text-surface transition-all">Order Now</button>
+</div>
+</div>
+<div class="reveal glass-card rounded-xl overflow-hidden group" style="transition-delay: 100ms;">
+<div class="h-64 w-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBeL6K5zIO89uQMHqThXbQjlIqzGqGW9JRijqUZ3vYFJH-zh6d2QD_TIE_tpwpBv0VUnoSQ6TdASDjIgHb1rslFZr6MZz7ay5QHmFNdNtqdgB0rfWkMCBCktY08xK6lUDDY842T2W0Tx4TqyBKIpI-W5F-ns-PLBcu_uGoyKrx7AGXqiN2V_BIzLTJqsjGXImIrGWN97oXyFOkvERBgDtWR2gHzz5vYBO92WMLKl9uP0GDpma5jfZQa'); background-position: 100% 0;"></div>
+<div class="p-md">
+<div class="flex justify-between items-center mb-2">
+<h3 class="font-headline-md text-headline-md text-primary">Wagyu Tenderloin</h3>
+<span class="font-headline-md text-headline-md text-accent-gold">$68</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">A5 Wagyu, truffled potato pavé, red wine bordelaise, seasonal root vegetables.</p>
+<button class="w-full border border-accent-gold/20 py-3 rounded-lg text-accent-gold font-label-caps text-label-caps uppercase hover:bg-accent-gold hover:text-surface transition-all">Order Now</button>
+</div>
+</div>
+<div class="reveal glass-card rounded-xl overflow-hidden group" style="transition-delay: 200ms;">
+<div class="h-64 w-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBeL6K5zIO89uQMHqThXbQjlIqzGqGW9JRijqUZ3vYFJH-zh6d2QD_TIE_tpwpBv0VUnoSQ6TdASDjIgHb1rslFZr6MZz7ay5QHmFNdNtqdgB0rfWkMCBCktY08xK6lUDDY842T2W0Tx4TqyBKIpI-W5F-ns-PLBcu_uGoyKrx7AGXqiN2V_BIzLTJqsjGXImIrGWN97oXyFOkvERBgDtWR2gHzz5vYBO92WMLKl9uP0GDpma5jfZQa'); background-position: 0 100%;"></div>
+<div class="p-md">
+<div class="flex justify-between items-center mb-2">
+<h3 class="font-headline-md text-headline-md text-primary">Truffle Tagliatelle</h3>
+<span class="font-headline-md text-headline-md text-accent-gold">$42</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Handmade pasta, shaved winter truffles, 36-month aged parmesan, sage butter.</p>
+<button class="w-full border border-accent-gold/20 py-3 rounded-lg text-accent-gold font-label-caps text-label-caps uppercase hover:bg-accent-gold hover:text-surface transition-all">Order Now</button>
+</div>
+</div>
+<div class="reveal glass-card rounded-xl overflow-hidden group" style="transition-delay: 300ms;">
+<div class="h-64 w-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBeL6K5zIO89uQMHqThXbQjlIqzGqGW9JRijqUZ3vYFJH-zh6d2QD_TIE_tpwpBv0VUnoSQ6TdASDjIgHb1rslFZr6MZz7ay5QHmFNdNtqdgB0rfWkMCBCktY08xK6lUDDY842T2W0Tx4TqyBKIpI-W5F-ns-PLBcu_uGoyKrx7AGXqiN2V_BIzLTJqsjGXImIrGWN97oXyFOkvERBgDtWR2gHzz5vYBO92WMLKl9uP0GDpma5jfZQa'); background-position: 50% 50%;"></div>
+<div class="p-md">
+<div class="flex justify-between items-center mb-2">
+<h3 class="font-headline-md text-headline-md text-primary">Herb Crusted Lamb</h3>
+<span class="font-headline-md text-headline-md text-accent-gold">$54</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Mint and parsley crust, roasted ratatouille, rosemary jus.</p>
+<button class="w-full border border-accent-gold/20 py-3 rounded-lg text-accent-gold font-label-caps text-label-caps uppercase hover:bg-accent-gold hover:text-surface transition-all">Order Now</button>
+</div>
+</div>
+<div class="reveal glass-card rounded-xl overflow-hidden group" style="transition-delay: 400ms;">
+<div class="h-64 w-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBeL6K5zIO89uQMHqThXbQjlIqzGqGW9JRijqUZ3vYFJH-zh6d2QD_TIE_tpwpBv0VUnoSQ6TdASDjIgHb1rslFZr6MZz7ay5QHmFNdNtqdgB0rfWkMCBCktY08xK6lUDDY842T2W0Tx4TqyBKIpI-W5F-ns-PLBcu_uGoyKrx7AGXqiN2V_BIzLTJqsjGXImIrGWN97oXyFOkvERBgDtWR2gHzz5vYBO92WMLKl9uP0GDpma5jfZQa'); background-position: 100% 100%;"></div>
+<div class="p-md">
+<div class="flex justify-between items-center mb-2">
+<h3 class="font-headline-md text-headline-md text-primary">Wild Salmon</h3>
+<span class="font-headline-md text-headline-md text-accent-gold">$38</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Crispy skin, citrus beurre blanc, charred asparagus, saffron risotto.</p>
+<button class="w-full border border-accent-gold/20 py-3 rounded-lg text-accent-gold font-label-caps text-label-caps uppercase hover:bg-accent-gold hover:text-surface transition-all">Order Now</button>
+</div>
+</div>
+<div class="reveal glass-card rounded-xl overflow-hidden group" style="transition-delay: 500ms;">
+<div class="h-64 w-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBeL6K5zIO89uQMHqThXbQjlIqzGqGW9JRijqUZ3vYFJH-zh6d2QD_TIE_tpwpBv0VUnoSQ6TdASDjIgHb1rslFZr6MZz7ay5QHmFNdNtqdgB0rfWkMCBCktY08xK6lUDDY842T2W0Tx4TqyBKIpI-W5F-ns-PLBcu_uGoyKrx7AGXqiN2V_BIzLTJqsjGXImIrGWN97oXyFOkvERBgDtWR2gHzz5vYBO92WMLKl9uP0GDpma5jfZQa'); background-position: 25% 75%;"></div>
+<div class="p-md">
+<div class="flex justify-between items-center mb-2">
+<h3 class="font-headline-md text-headline-md text-primary">Chocolate Fondant</h3>
+<span class="font-headline-md text-headline-md text-accent-gold">$18</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Molten heart, raspberry sorbet, gold leaf, hazelnut crumble.</p>
+<button class="w-full border border-accent-gold/20 py-3 rounded-lg text-accent-gold font-label-caps text-label-caps uppercase hover:bg-accent-gold hover:text-surface transition-all">Order Now</button>
+</div>
+</div>
+</div>
+</section>
+<section class="py-xl bg-surface-container-low" id="about">
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 lg:grid-cols-2 gap-lg items-center">
+<div class="reveal relative">
+<div class="absolute -top-4 -left-4 w-32 h-32 border-t-2 border-l-2 border-accent-gold/40 z-0"></div>
+<div class="relative z-10 rounded-xl overflow-hidden shadow-2xl h-[500px]">
+<img class="w-full h-full object-cover" data-alt="A cinematic, high-contrast photograph of a professional chef in a modern kitchen, meticulously plating a delicate gourmet dish. The lighting is focused and warm, highlighting the textures of fresh herbs and artistic sauces against a dark charcoal background. The atmosphere is one of focused expertise and culinary passion." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMOY9vJ1mUeJH2gatF6ebfock8A3gRy8-46jD3QV0gFrotZmUTFPkloMjM67df7pdxTU5QI4AEJosW3uPVH6k2hV4FANj1zNQ_felZ6XGJaIpR0nPDUf6xR3nf3S-CIGgVFizsky2VwAvplbA9w2x0IiOjjYhhB_Yg5rR6T6KhqrELjKS0Rtl9tvM6PEdDNTaqXKTJJs8_xZlhz8jX5Wo_HDhMGCugt3wGcPMEkCQiGRRfThzmUONb"/>
+</div>
+<div class="absolute -bottom-4 -right-4 w-32 h-32 border-b-2 border-r-2 border-accent-gold/40 z-0"></div>
+</div>
+<div class="reveal space-y-md">
+<span class="font-label-caps text-label-caps text-accent-gold uppercase tracking-widest">Our Heritage</span>
+<h2 class="font-display-lg-mobile text-display-lg-mobile text-on-background">A Legacy of Culinary Artistry</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant italic">"We believe food is the ultimate form of expression—a bridge between nature's harvest and the human spirit."</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Founded in 2012, Savor &amp; Spice has redefined modern gastronomy by blending traditional European techniques with bold, global flavors. Our philosophy centers on **Farm-to-table ingredients** and the brilliance of our **Award-winning chefs**.</p>
+<div class="grid grid-cols-2 gap-md pt-6">
+<div>
+<h4 class="font-headline-md text-headline-md text-primary mb-2">12+</h4>
+<p class="font-label-caps text-label-caps uppercase text-on-primary-container">Michelin Stars Combined</p>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md text-primary mb-2">100%</h4>
+<p class="font-label-caps text-label-caps uppercase text-on-primary-container">Sustainable Sourcing</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-xl max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-md">
+<div class="reveal glass-card p-lg rounded-xl text-center flex flex-col items-center">
+<div class="w-16 h-16 bg-accent-gold/10 text-accent-gold rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-4xl">local_mall</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Fresh Ingredients</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Hand-picked daily from local organic farms to ensure peak flavor.</p>
+</div>
+<div class="reveal glass-card p-lg rounded-xl text-center flex flex-col items-center" style="transition-delay: 100ms;">
+<div class="w-16 h-16 bg-accent-gold/10 text-accent-gold rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-4xl">skillet</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Expert Chefs</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Visionary creators pushing the boundaries of contemporary cuisine.</p>
+</div>
+<div class="reveal glass-card p-lg rounded-xl text-center flex flex-col items-center" style="transition-delay: 200ms;">
+<div class="w-16 h-16 bg-accent-gold/10 text-accent-gold rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-4xl">wine_bar</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Premium Dining</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">An atmosphere designed for intimacy, luxury, and celebration.</p>
+</div>
+<div class="reveal glass-card p-lg rounded-xl text-center flex flex-col items-center" style="transition-delay: 300ms;">
+<div class="w-16 h-16 bg-accent-gold/10 text-accent-gold rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-4xl">calendar_month</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Fast Reservations</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Seamless booking experience with instant digital confirmation.</p>
+</div>
+</div>
+</section>
+<section class="py-xl overflow-hidden" id="gallery">
+<div class="text-center mb-lg reveal">
+<span class="font-label-caps text-label-caps text-accent-gold uppercase tracking-[0.3em] mb-4 block">Our Atmosphere</span>
+<h2 class="font-headline-lg text-headline-lg text-on-background">The Savor Gallery</h2>
+</div>
+<div class="columns-1 md:columns-2 lg:columns-4 gap-md px-gutter space-y-md">
+<div class="reveal break-inside-avoid rounded-xl overflow-hidden group relative">
+<img class="w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A dark, atmospheric interior of a luxury restaurant dining room. The space features black marble tables, velvet chairs in deep emerald, and soft golden ambient lighting from minimalist pendant lamps. The background is slightly blurred, creating a sense of depth and exclusivity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCID-TSKn25QzaROaC7YeEgktQyeZHwLK2celyDnV7qbNsKyJ9_U8P29wK6Tm54pp0AXtiCdPIcBMQFinmVcMS7zguo3AenktzUSuzpm2CY4x0wfzrpp_vQzcAj-53IY-o3MO1MMMsYdHv71a9YyhMIhOqa5_0alU4wXUTxirCgTw1JJvEvb3y1iVTv471BH2zwEAOp-ham9Xfqj0IBg4nmAODBkd38QGZGp8-yV-jhvECDM07NhaWV"/>
+<div class="absolute inset-0 bg-accent-gold/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-5xl">zoom_in</span>
+</div>
+</div>
+<div class="reveal break-inside-avoid rounded-xl overflow-hidden group relative">
+<img class="w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A close-up shot of a sommelier pouring aged red wine into a crystal glass. The deep crimson liquid swirls elegantly, catching the light from a nearby candle. The background is a dark, moody wine cellar with wooden racks visible." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-rZroIxj2Y_78_YGapBt64V_ftkvf-uDqH5QgcpMmFcwmX_4uitpJVej_EQqts6oEcoJ3ElZ0J_bUS8vmy8C1OlBHPfMcNusbcesBkWRIXrzGLL4RLcWLwVNbrW6auRDu6dK8BTwc9lAQ5EzpT1-wKEMkGUgoENblvOBgeLplMXQe7Ke59O2PEwlMrpvcN33Bz7qNqklh8CTGUD-prd-g88jPE43EcobIgpEAnrN2QQN9c5R5dIZ-"/>
+<div class="absolute inset-0 bg-accent-gold/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-5xl">zoom_in</span>
+</div>
+</div>
+<div class="reveal break-inside-avoid rounded-xl overflow-hidden group relative">
+<img class="w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A beautifully prepared dessert tray featuring a variety of artisanal chocolates and macarons arranged on a slate platter. The colors are vibrant—pinks, golds, and deep browns—contrasting sharply against the dark background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSMJCL0-_5X6AKX8jPZHmT6XAYcKBKQ_JLI9gVt8v-fGHF2LP_feEbkbxHrTBmVmdCYBzOCqmKHDcG1Aoqpm7mwGhOwS6qNQ-fk8rCoMSTOv13-Gc9DAXjsD2wlIitPw3M_TaLTZxVlVDL6niL8zJEvFwqhWl_cRyGhnNwVnk-YaOxzDVmoN9cdROGjE_POkUd_wwvPvrVceGiHfuyDMDi-5M2oxwx38wsKCO504TunpsF7N7V629f"/>
+<div class="absolute inset-0 bg-accent-gold/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-5xl">zoom_in</span>
+</div>
+</div>
+<div class="reveal break-inside-avoid rounded-xl overflow-hidden group relative">
+<img class="w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Exterior shot of a modern restaurant at night. Large glass windows reveal a warm, inviting interior. The building architecture is sleek with dark stone walls and elegant signage. People can be seen dining comfortably inside." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6peYZMs-SHn4MhFkLAz_Wn53Fpj1U3OqPGTHgEHJvAOa1s00bbxFxQl7FOuwq1yEOOWgE21co1ekWWqGVkmbryo_WahnzdxAyN4A5gFhkU4vOfnDaLQqgIyVCpXIvrlvo-UGcFdpxWUz7GYAX3C7IFFybTV8anfZwGWeI-Ad__SqbzOwxKdP34bukbZgm7REHJtM61EJ4Cp0LwPfc8uq4-7d5miB1JGdz3R7n9GcyIYbfZVc9jcwG"/>
+<div class="absolute inset-0 bg-accent-gold/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-5xl">zoom_in</span>
+</div>
+</div>
+</div>
+</section>
+<section class="py-xl bg-surface-container" id="reservations">
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 lg:grid-cols-2 gap-lg">
+<div class="reveal">
+<span class="font-label-caps text-label-caps text-accent-gold uppercase tracking-widest mb-4 block">Plan Your Visit</span>
+<h2 class="font-display-lg-mobile text-display-lg-mobile text-on-background mb-8">Reserve Your Journey</h2>
+<form class="space-y-md glass-card p-lg rounded-xl">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<div class="space-y-sm">
+<label class="font-label-caps text-label-caps uppercase text-on-surface-variant">Full Name</label>
+<input class="w-full bg-surface-container-lowest border-0 border-b border-outline-variant focus:border-accent-gold focus:ring-0 text-on-surface transition-colors py-3" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-sm">
+<label class="font-label-caps text-label-caps uppercase text-on-surface-variant">Email</label>
+<input class="w-full bg-surface-container-lowest border-0 border-b border-outline-variant focus:border-accent-gold focus:ring-0 text-on-surface transition-colors py-3" placeholder="john@example.com" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<div class="space-y-sm">
+<label class="font-label-caps text-label-caps uppercase text-on-surface-variant">Date</label>
+<input class="w-full bg-surface-container-lowest border-0 border-b border-outline-variant focus:border-accent-gold focus:ring-0 text-on-surface transition-colors py-3" type="date"/>
+</div>
+<div class="space-y-sm">
+<label class="font-label-caps text-label-caps uppercase text-on-surface-variant">Time</label>
+<select class="w-full bg-surface-container-lowest border-0 border-b border-outline-variant focus:border-accent-gold focus:ring-0 text-on-surface transition-colors py-3">
+<option>18:00</option>
+<option>19:00</option>
+<option>20:00</option>
+<option>21:00</option>
+</select>
+</div>
+<div class="space-y-sm">
+<label class="font-label-caps text-label-caps uppercase text-on-surface-variant">Guests</label>
+<select class="w-full bg-surface-container-lowest border-0 border-b border-outline-variant focus:border-accent-gold focus:ring-0 text-on-surface transition-colors py-3">
+<option>1 Person</option>
+<option>2 People</option>
+<option>4 People</option>
+<option>6+ People</option>
+</select>
+</div>
+</div>
+<div class="pt-6">
+<button class="btn-gold w-full py-4 rounded-xl font-headline-md text-headline-md uppercase tracking-widest" type="submit">Confirm Booking</button>
+</div>
+</form>
+</div>
+<div class="reveal flex flex-col justify-center space-y-lg lg:pl-lg" id="contact">
+<div class="space-y-md">
+<h3 class="font-headline-lg text-headline-lg text-primary">Contact Details</h3>
+<div class="space-y-4">
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-accent-gold">location_on</span>
+<p class="font-body-md text-body-md">123 Gastronomy Avenue, Culinary District, NYC 10001</p>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-accent-gold">call</span>
+<p class="font-body-md text-body-md">+1 (212) 555-0198</p>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-accent-gold">mail</span>
+<p class="font-body-md text-body-md">reservations@savorandspice.com</p>
+</div>
+</div>
+</div>
+<div class="rounded-xl overflow-hidden h-64 grayscale opacity-70 hover:grayscale-0 hover:opacity-100 transition-all duration-700 shadow-xl border border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="A stylized, minimalist map showing the area around Manhattan, NYC. The map uses a dark mode palette with gold lines for primary streets and glowing markers for points of interest. The design is elegant and aligns with a luxury brand identity." data-location="Manhattan, New York" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2cRbkmbbmTAqGZ32KPKiEnKxGjfMY3WOzyzgxZC50AyYxAiulpq8ztBwEPfRQK8xXQ-m8QX9Y7nsHySfJkOnMA0WkFdQzFcvS4Z5qoZMqTNiuWDa5wBiAmLc0xie2z_xxJBaJCFGPU6tPJqpSjAHp5IOmJ89us-frechbonAfsJi8FloXTlsWSVfRXsTvp2iislqoM0HmWFIiopZvhRzQU_Pal5KXjvfKSA6wmgUsEkEl88OizF7o"/>
+</div>
+</div>
+</div>
+</section>
+<footer class="bg-surface-container-lowest border-t border-outline-variant rounded-t-lg">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-lg px-gutter py-xl max-w-container-max mx-auto">
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<img alt="Logo" class="h-12 w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbsIyz58JbALYEr6pXyf_Czt32Y99Oy7aPDbHxGC6yAi45HTlbxkoQoMtyZMht1njQIb9NohrAn-ISVp44SF0Sbf_KJqDa1S08_7WlgKC7U3LIVvIPk_JnMKB454o34P2j4aDTjvmVVoQQFIC5Bpr9H0J-UQ2k8KNIDLofr8TzFOhNHCL7UrNhPZUaKxpaJpauIJjU4sRI4qlZuAtjLK3-u5B5eIyQiNgkjMhvbdOcVQsfv7fj3JSv"/>
+<span class="font-headline-md text-headline-md text-primary">Savor &amp; Spice</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Defining the standard of fine dining through passion and precision.</p>
+<div class="flex space-x-4">
+<a class="w-10 h-10 rounded-full border border-outline text-on-surface-variant flex items-center justify-center hover:border-accent-gold hover:text-accent-gold transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="w-10 h-10 rounded-full border border-outline text-on-surface-variant flex items-center justify-center hover:border-accent-gold hover:text-accent-gold transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="w-10 h-10 rounded-full border border-outline text-on-surface-variant flex items-center justify-center hover:border-accent-gold hover:text-accent-gold transition-colors" href="#"><span class="material-symbols-outlined">alternate_email</span></a>
+</div>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-primary uppercase tracking-widest mb-6">Quick Links</h4>
+<ul class="space-y-4 font-body-md text-body-md">
+<li><a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#menu">Lunch Menu</a></li>
+<li><a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#menu">Dinner Menu</a></li>
+<li><a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#gallery">Private Dining</a></li>
+<li><a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#">Careers</a></li>
+<li><a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#">Sustainability</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-primary uppercase tracking-widest mb-6">Legal</h4>
+<ul class="space-y-4 font-body-md text-body-md">
+<li><a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#">Terms of Service</a></li>
+<li><a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#">Accessibility</a></li>
+<li><a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#">Press Kit</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h4 class="font-label-caps text-label-caps text-primary uppercase tracking-widest mb-6">Join the Circle</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Receive invitations to seasonal tasting events and chef's table experiences.</p>
+<div class="relative">
+<input class="w-full bg-surface border-0 border-b border-outline-variant focus:border-accent-gold focus:ring-0 py-3 pr-12" placeholder="Email Address" type="email"/>
+<button class="absolute right-0 top-1/2 -translate-y-1/2 text-accent-gold hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="border-t border-outline-variant/10 py-6 text-center">
+<p class="font-label-caps text-label-caps uppercase text-on-surface-variant opacity-50">© 2024 Savor &amp; Spice. All Rights Reserved.</p>
+</div>
+</footer>
+<script>
+        // Reveal Animations on Scroll
+        const revealElements = document.querySelectorAll('.reveal');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        revealElements.forEach(el => observer.observe(el));
+
+        // Parallax Effect for Hero
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const parallax = document.querySelector('.hero-parallax');
+            if (parallax) {
+                parallax.style.transform = `translateY(${scrolled * 0.5}px)`;
+            }
+        });
+
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body></html>
